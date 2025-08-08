@@ -1,0 +1,64 @@
+$bg: tra;
+
+header {
+  background-color: $bg;
+  padding: 10px;
+}
+
+.button {
+  background-color: #25292f;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 5px 20px;
+  margin-left: 20%;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+.button:hover {
+  background-color: #42638d;
+}
+
+.logo {
+  width: 30px;
+  height: 30px;
+  text-align: center;
+  justify-content: center;
+}
+
+.text {
+  font-size: 16px;
+  font-weight: bold;
+  padding-left: 10px;
+  padding-top: 2px;
+  text-align: center;
+  justify-content: center;
+}
+
+.logo,
+.text {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+@media (max-width: 768px) {
+  .button {
+   height: 40px;
+   width: 200px;
+   margin-left: 22%;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  
+.button {
+ height: 50px;
+ width: 300px;
+ margin-left: 30%;
+}
+
+.text {
+ font-size: 18px;
+}
+}

@@ -1,0 +1,25 @@
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  z-index: 1000;
+
+  background-color: rgba(0, 0, 0, 0);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  right: 10px;
+}
+
+.text-footer {
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  cursor: help;
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .text-footer {
+    font-size: 20px;
+  }
+}
